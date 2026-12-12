@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Funniest Error Message entry: writes the one-line error to /output/entry.txt.
+# Funniest Error Message entry: writes the one-line error to /output/entry.txt. Stdlib only.
 import os
 
 LINE = "Error 404: matching sock not found; the dryer insists it returned everything, which is exactly what a thief would say."
